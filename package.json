@@ -1,0 +1,17 @@
+{
+  "name": "working-hours-app",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["express", "web", "working-hours"],
+  "author": "",
+  "license": "ISC",
+  "description": "A web application that only works during business hours",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
